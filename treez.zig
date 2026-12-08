@@ -872,7 +872,7 @@ pub const CursorWithValidation = struct {
     };
 
     pub const PredicateList = std.ArrayListUnmanaged(EqualPredicate);
-    pub const PredicateMap = std.AutoHashMapUnmanaged(u32, packed struct { index: u32, len: u32 });
+    pub const PredicateMap = std.AutoHashMapUnmanaged(u32, bitpack struct { index: u32, len: u32 });
 
     pub const CaptureIdNameMap = std.StringHashMapUnmanaged(u32);
 
